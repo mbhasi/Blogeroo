@@ -1,0 +1,199 @@
+/* ---------------------------------------------------------------------
+   Blogeroo design tokens
+   A warm, editorial palette: soft blush paper, deep wine ink, and a
+   single "heart red" accent that carries the "Heart of the Internet"
+   idea through buttons, links, and hovers. Fraunces (a warm, slightly
+   quirky serif) carries headings; Inter carries body text.
+------------------------------------------------------------------------ */
+:root {
+  --color-bg: #fff8f5;
+  --color-surface: #ffffff;
+  --color-ink: #2b1620;
+  --color-primary: #e6304b;
+  --color-primary-dark: #b81f38;
+  --color-primary-soft: #fde2e7;
+  --color-muted: #8a737a;
+  --color-border: #f0dfe0;
+  --color-footer-bg: #2b1620;
+  --color-footer-text: #f6e9e3;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(43, 22, 32, 0.06);
+  --shadow-md: 0 8px 24px rgba(43, 22, 32, 0.10);
+  --shadow-lg: 0 16px 40px rgba(43, 22, 32, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--color-ink);
+  margin: 0 0 0.5em 0;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0 0 1em 0;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button, input, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- shared buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 20px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--color-primary-dark);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--color-ink);
+  border-color: var(--color-border);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background: var(--color-primary-soft);
+}
+
+.btn-danger {
+  background: transparent;
+  color: var(--color-primary-dark);
+  border-color: var(--color-primary-soft);
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: var(--color-primary-soft);
+}
+
+.btn-small {
+  padding: 6px 14px;
+  font-size: 0.85rem;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.btn-file {
+  overflow: hidden;
+}
+
+.btn-create {
+  background: var(--color-primary);
+  color: #fff;
+  padding: 12px 26px;
+  font-size: 1rem;
+  box-shadow: var(--shadow-md);
+}
+
+.btn-create:hover:not(:disabled) {
+  background: var(--color-primary-dark);
+  box-shadow: var(--shadow-lg);
+}
+
+/* ---------- shared form elements ---------- */
+.field-error {
+  color: var(--color-primary-dark);
+  font-size: 0.82rem;
+  margin-top: -6px;
+}
+
+.form-error {
+  background: var(--color-primary-soft);
+  color: var(--color-primary-dark);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+}
+
+.empty-state {
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.page-loading {
+  padding: 60px 20px;
+  text-align: center;
+  color: var(--color-muted);
+}

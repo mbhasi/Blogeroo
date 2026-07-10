@@ -1,0 +1,50 @@
+.editor-page {
+  display: flex;
+  justify-content: center;
+  padding: 48px 20px 100px;
+}
+
+.editor-card {
+  width: 100%;
+  max-width: 720px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: 36px 36px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.editor-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.editor-field input,
+.editor-field textarea {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  font-weight: 400;
+  color: var(--color-ink);
+  background: var(--color-bg);
+  font-family: inherit;
+  line-height: 1.6;
+}
+
+.editor-field input:focus,
+.editor-field textarea:focus {
+  background: var(--color-surface);
+}
+
+.editor-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

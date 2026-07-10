@@ -1,0 +1,69 @@
+.account-page {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 56px 24px 100px;
+}
+
+.account-page h2 {
+  margin-bottom: 32px;
+}
+
+.account-row {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.account-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-muted);
+}
+
+.account-value {
+  font-size: 1.02rem;
+}
+
+.account-edit-inline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.account-edit-inline input {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+  background: var(--color-surface);
+  min-width: 200px;
+}
+
+.account-edit-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 320px;
+}
+
+.account-edit-block input {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  background: var(--color-surface);
+}
+
+.account-edit-block-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.account-danger {
+  padding-top: 32px;
+  display: flex;
+  justify-content: flex-start;
+}

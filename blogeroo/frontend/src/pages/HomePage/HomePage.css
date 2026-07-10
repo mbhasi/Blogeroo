@@ -1,0 +1,27 @@
+.home-page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 90px 24px 120px;
+  text-align: center;
+}
+
+.home-title {
+  font-size: clamp(3rem, 8vw, 5rem);
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.home-subtitle {
+  font-family: var(--font-body);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin: 6px 0 44px;
+}
+
+.home-search {
+  max-width: 520px;
+  margin: 0 auto;
+}
